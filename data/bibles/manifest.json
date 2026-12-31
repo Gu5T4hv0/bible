@@ -1,0 +1,15 @@
+{
+  "hebrewFolder": "WLC",
+  "versions": [
+    {
+      "id": "naa",
+      "name": "Nova Almeida Atualizada",
+      "folder": "NAA"
+    },
+    {
+      "id": "jps",
+      "name": "JPS 1917 (inglês, Antigo Testamento)",
+      "folder": "JPS"
+    }
+  ]
+}

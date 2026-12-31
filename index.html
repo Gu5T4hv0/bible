@@ -1,0 +1,1678 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gênesis 1 — Estudo Exegético Bíblico</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#001E44',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#18345D',
+        'light-on-primary-container': '#ECF0FF',
+        'light-secondary': '#555F71',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E2F9',
+        'light-on-secondary-container': '#283141',
+        'light-tertiary': '#653E10',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#EAEBF0',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#EAEBF0',
+        'light-surface-dim': '#DADCE4',
+        'light-surface-bright': '#F4F5F8',
+        'light-surface-container-lowest': '#EAEBF0',
+        'light-surface-container-low': '#E3E5EB',
+        'light-surface-container': '#EAEBF0',
+        'light-surface-container-high': '#F1F2F6',
+        'light-surface-container-highest': '#DFE1E8',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#DFE1E8',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#D3D6DF',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#AEC7F9',
+        'dark-primary': '#AEC7F9',
+        'dark-on-primary': '#133059',
+        'dark-primary-container': '#18345D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#BDC7DC',
+        'dark-on-secondary': '#283141',
+        'dark-secondary-container': '#3E4759',
+        'dark-on-secondary-container': '#D9E2F9',
+        'dark-tertiary': '#F5BB82',
+        'dark-on-tertiary': '#492900',
+        'dark-tertiary-container': '#4F2C00',
+        'dark-on-tertiary-container': '#FFDCBD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#22252A',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#22252A',
+        'dark-surface-dim': '#1B1E22',
+        'dark-surface-bright': '#2E3239',
+        'dark-surface-container-lowest': '#22252A',
+        'dark-surface-container-low': '#1D2024',
+        'dark-surface-container': '#22252A',
+        'dark-surface-container-high': '#282C32',
+        'dark-surface-container-highest': '#191B1F',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#32363E',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#32363E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#455F8A',
+      },
+      boxShadow: {
+        'neu-flat': '6px 6px 12px rgba(166, 174, 190, 0.48), -6px -6px 12px rgba(255, 255, 255, 0.85)',
+        'neu-sm': '4px 4px 8px rgba(166, 174, 190, 0.45), -4px -4px 8px rgba(255, 255, 255, 0.85)',
+        'neu-xs': '2px 2px 5px rgba(166, 174, 190, 0.40), -2px -2px 5px rgba(255, 255, 255, 0.80)',
+        'neu-inset': 'inset 4px 4px 8px rgba(166, 174, 190, 0.48), inset -4px -4px 8px rgba(255, 255, 255, 0.85)',
+        'neu-inset-sm': 'inset 2px 2px 5px rgba(166, 174, 190, 0.45), inset -2px -2px 5px rgba(255, 255, 255, 0.80)',
+        'dark-neu-flat': '6px 6px 14px rgba(10, 11, 14, 0.65), -5px -5px 12px rgba(48, 53, 62, 0.45)',
+        'dark-neu-sm': '4px 4px 9px rgba(10, 11, 14, 0.60), -3px -3px 8px rgba(48, 53, 62, 0.42)',
+        'dark-neu-xs': '2px 2px 5px rgba(10, 11, 14, 0.55), -2px -2px 5px rgba(48, 53, 62, 0.38)',
+        'dark-neu-inset': 'inset 4px 4px 9px rgba(10, 11, 14, 0.65), inset -4px -4px 8px rgba(48, 53, 62, 0.42)',
+        'dark-neu-inset-sm': 'inset 2px 2px 5px rgba(10, 11, 14, 0.60), inset -2px -2px 4px rgba(48, 53, 62, 0.38)',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .font-hebrew {
+      font-family: "Frank Ruhl Libre", "STIX Two Text", serif;
+      line-height: 1.75;
+    }
+
+    @keyframes popoverIn {
+      from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes chapterIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sheetSlideUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes panelSlideLeft {
+      from { opacity: 0; transform: translateX(14px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-popover-in {
+      transform-origin: top center;
+      animation: popoverIn 200ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .animate-chapter-in {
+      animation: chapterIn 240ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .animate-panel-in {
+      animation: sheetSlideUp 220ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    @media (min-width: 1024px) {
+      .animate-panel-in {
+        animation: panelSlideLeft 220ms cubic-bezier(0.2, 0, 0, 1) both;
+      }
+    }
+    .animate-card-in {
+      animation: cardIn 220ms cubic-bezier(0.2, 0, 0, 1) both;
+      animation-delay: var(--stagger-delay, 0ms);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-popover-in,
+      .animate-chapter-in,
+      .animate-panel-in,
+      .animate-card-in {
+        animation: none !important;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar (Sefaria-inspired) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm">
+      <div class="w-full px-gutter-md lg:px-gutter-xl min-h-[3.5rem] py-1.5 lg:py-0 flex flex-wrap items-center justify-between gap-x-gutter-md gap-y-1.5">
+
+        <!-- Brand & Passage Breadcrumb -->
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="w-8 h-8 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs flex items-center justify-center font-headline text-title-md">א</span>
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface hidden sm:inline">Mikraot</span>
+          </div>
+
+          <span class="text-light-outline-variant dark:text-dark-outline-variant hidden sm:inline" aria-hidden="true">/</span>
+
+          <nav aria-label="Navegação de livro e capítulo" class="relative flex items-center gap-gutter-xs">
+            <button type="button" id="btn-book-selector" aria-expanded="false" aria-controls="book-chapter-popover" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span id="header-passage-label" class="font-title text-title-lg" data-design-text-token="title-lg">Gênesis 1</span>
+              <span id="header-passage-hebrew" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant hidden xl:inline" dir="rtl">בְּרֵאשִׁית</span>
+              <span id="book-selector-chevron" class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter ease-surface-enter" aria-hidden="true">expand_more</span>
+            </button>
+
+            <!-- Book & Chapter Selector Popover -->
+            <div id="book-chapter-popover" hidden role="dialog" aria-label="Selecionar livro e capítulo" class="animate-popover-in absolute left-0 top-full mt-2 w-80 sm:w-96 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-flat dark:shadow-dark-neu-flat z-50 flex flex-col overflow-hidden">
+              <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center justify-start gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs p-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm" role="tablist" aria-label="Testamento">
+                  <button type="button" data-pop-testament="ot" aria-selected="true" class="pop-testament-btn px-gutter-sm py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs font-label text-label-sm">AT</button>
+                  <button type="button" data-pop-testament="nt" aria-selected="false" class="pop-testament-btn px-gutter-sm py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">NT</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 p-gutter-xs gap-gutter-xs">
+                <div id="pop-books-list" class="sm:col-span-5 max-h-64 overflow-y-auto no-scrollbar rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm p-gutter-xs flex flex-col gap-1">
+                  <!-- Populated by script -->
+                </div>
+                <div class="sm:col-span-7 p-gutter-sm flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-xs">
+                    <span id="pop-selected-book-name" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Gênesis</span>
+                  </div>
+                  <div id="pop-chapters-grid" class="grid grid-cols-5 gap-1.5 max-h-52 overflow-y-auto no-scrollbar p-0.5">
+                    <!-- Populated by script -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+        <!-- Reading Mode Tabs + Version A/B Selectors (Top Bar) -->
+        <div class="order-3 lg:order-2 w-full lg:w-auto flex flex-wrap items-center justify-between lg:justify-start gap-gutter-md pt-1.5 lg:pt-0">
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Modo de visualização do texto" class="flex items-center gap-1 p-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm">
+              <button role="tab" id="tab-interlinear" aria-selected="true" tabindex="0" data-view-mode="interlinear" class="view-tab px-gutter-md py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary font-label text-label-lg transition-all duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Leitura</span>
+              </button>
+              <button role="tab" id="tab-compare" aria-selected="false" tabindex="-1" data-view-mode="compare" class="view-tab px-gutter-md py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Comparar versões</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Version Selector (Modular slot for future Bible version files) -->
+          <div class="flex items-center gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <label for="select-version-primary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden sm:inline">Versão </span>A:</label>
+              <select id="select-version-primary" class="rounded-md border-0 bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface font-body text-body-sm py-1.5 pl-2.5 pr-7 focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary">
+                <option value="naa" selected>NAA</option>
+                <option value="jps">JPS</option>
+              </select>
+            </div>
+
+            <div id="compare-version-wrapper" class="hidden flex items-center gap-gutter-xs">
+              <label for="select-version-secondary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden sm:inline">Versão </span>B:</label>
+              <select id="select-version-secondary" class="rounded-md border-0 bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface font-body text-body-sm py-1.5 pl-2.5 pr-7 focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary">
+                <option value="jps" selected>JPS</option>
+                <option value="naa">NAA</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Group: Search + Display Controls -->
+        <div class="order-2 lg:order-3 relative flex items-center gap-gutter-sm shrink-0">
+          <!-- Search Input -->
+          <div class="w-40 hidden md:block">
+            <label for="search-passage" class="sr-only">Buscar</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-2.5 pointer-events-none" aria-hidden="true">search</span>
+              <input id="search-passage" type="search" placeholder="Buscar" class="w-full pl-8 pr-2.5 py-1.5 rounded-md border-0 bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-sm focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none">
+            </div>
+          </div>
+          <!-- Sefaria-style Display Menu Trigger ("A") -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="btn-display-menu" aria-expanded="false" aria-controls="display-menu-popover" aria-label="Configurações de exibição do texto" title="Idioma, fonte e vogais" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="font-display text-headline-md leading-none" aria-hidden="true">A</span>
+          </button>
+
+          <!-- Sefaria-style Display Settings Popover -->
+          <div id="display-menu-popover" hidden role="dialog" aria-label="Configurações de exibição" class="animate-popover-in absolute right-0 top-full mt-2 w-72 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-flat dark:shadow-dark-neu-flat z-50 overflow-hidden">
+            <!-- Language Mode Radio Pills -->
+            <div class="p-gutter-md flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Idioma exibido">
+              <button type="button" role="radio" data-lang-mode="hebrew" aria-checked="false" class="lang-mode-btn w-full px-gutter-md py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface dark:text-dark-on-surface flex items-center justify-between gap-gutter-sm font-body text-body-md transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span>Hebraico</span>
+                <span class="lang-radio-dot w-5 h-5 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm flex items-center justify-center shrink-0"></span>
+              </button>
+              <button type="button" role="radio" data-lang-mode="translation" aria-checked="false" class="lang-mode-btn w-full px-gutter-md py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface dark:text-dark-on-surface flex items-center justify-between gap-gutter-sm font-body text-body-md transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span>Tradução</span>
+                <span class="lang-radio-dot w-5 h-5 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm flex items-center justify-center shrink-0"></span>
+              </button>
+              <button type="button" role="radio" data-lang-mode="both" aria-checked="true" class="lang-mode-btn w-full px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs flex items-center justify-between gap-gutter-sm font-body text-body-md font-bold transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span>Hebraico com Tradução</span>
+                <span class="lang-radio-dot w-5 h-5 rounded-full bg-light-on-primary dark:bg-dark-on-primary text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Layout Mode (Icon-only drawings: Intercalado / Tradução+Hebraico / Hebraico+Tradução) -->
+            <div class="px-gutter-md py-gutter-sm">
+              <div class="grid grid-cols-3 gap-gutter-xs p-1 rounded-md bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm" role="group" aria-label="Formatação do texto">
+                <button type="button" data-layout-mode="stacked" aria-pressed="true" aria-label="Intercalado" title="Intercalado" class="layout-mode-btn py-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary flex items-center justify-center transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <svg class="w-6 h-5" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="6" y="6" width="16" height="2" rx="1" fill="currentColor" opacity="0.7"></rect>
+                    <rect x="2" y="12" width="20" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="2" y="16" width="14" height="2" rx="1" fill="currentColor" opacity="0.7"></rect>
+                  </svg>
+                </button>
+                <button type="button" data-layout-mode="side-tr-he" aria-pressed="false" aria-label="Lado a lado: Tradução primeiro, Hebraico depois" title="Lado a lado: Tradução e Hebraico" class="layout-mode-btn py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface flex items-center justify-center transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <svg class="w-6 h-5" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+                    <rect x="1" y="2" width="9" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="1" y="6" width="7" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="1" y="10" width="9" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="1" y="14" width="6" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="14" y="2" width="9" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="16" y="6" width="7" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="14" y="10" width="9" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="17" y="14" width="6" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                  </svg>
+                </button>
+                <button type="button" data-layout-mode="side-he-tr" aria-pressed="false" aria-label="Lado a lado: Hebraico primeiro, Tradução depois" title="Lado a lado: Hebraico e Tradução" class="layout-mode-btn py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface flex items-center justify-center transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <svg class="w-6 h-5" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+                    <rect x="1" y="2" width="9" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="3" y="6" width="7" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="1" y="10" width="9" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="4" y="14" width="6" height="2" rx="1" fill="currentColor" opacity="0.75"></rect>
+                    <rect x="14" y="2" width="9" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="14" y="6" width="7" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="14" y="10" width="9" height="2" rx="1" fill="currentColor"></rect>
+                    <rect x="14" y="14" width="6" height="2" rx="1" fill="currentColor"></rect>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Font Size Stepper -->
+            <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <button type="button" id="btn-font-dec" aria-label="Diminuir tamanho da fonte" class="w-8 h-8 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface flex items-center justify-center transition-all duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+              </button>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Tamanho da Fonte</span>
+              <button type="button" id="btn-font-inc" aria-label="Aumentar tamanho da fonte" class="w-8 h-8 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface flex items-center justify-center transition-all duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </button>
+            </div>
+
+            <!-- Vowels (Niqqud) Switch -->
+            <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Vogais (Niqqud)</span>
+              <button type="button" id="btn-toggle-vowels" role="switch" aria-checked="true" aria-label="Mostrar ou ocultar vogais no hebraico" class="w-11 h-6 rounded-full bg-light-primary dark:bg-dark-primary shadow-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="w-5 h-5 rounded-full bg-light-on-primary dark:bg-dark-on-primary shadow-sm block"></span>
+              </button>
+            </div>
+
+            <!-- Cantillation (Te'amim) Switch -->
+            <div class="px-gutter-md pb-gutter-sm pt-1 bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Cantilação (Te&#39;amim)</span>
+              <button type="button" id="btn-toggle-cantillation" role="switch" aria-checked="true" aria-label="Mostrar ou ocultar cantilação no hebraico" class="w-11 h-6 rounded-full bg-light-primary dark:bg-dark-primary shadow-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="w-5 h-5 rounded-full bg-light-on-primary dark:bg-dark-on-primary shadow-sm block"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="btn-toggle-theme" aria-label="Alternar modo claro e escuro" title="Alternar tema" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" id="theme-icon" aria-hidden="true">dark_mode</span>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Main Split-Pane Workspace -->
+    <main class="flex-1 w-full grid grid-cols-1 lg:grid-cols-12">
+
+      <!-- Left/Center Column: Biblical Text Reader -->
+      <section id="reader-section" aria-label="Leitor bíblico" class="lg:col-span-12 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col">
+
+        <!-- Reader Chapter Heading -->
+        <div class="px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-gutter-sm flex flex-col items-center">
+          <div class="flex flex-col items-center gap-0.5">
+            <!-- COMPONENT: typography-display -->
+            <h1 id="reader-chapter-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance text-center">Gênesis 1</h1>
+            <span id="reader-chapter-hebrew" class="font-hebrew text-headline-md text-light-on-surface-variant dark:text-dark-on-surface-variant" dir="rtl">בְּרֵאשִׁית</span>
+          </div>
+        </div>
+
+        <!-- Edge Chapter Prev/Next Buttons (Desktop only, vertically centered) -->
+        <div class="hidden lg:flex sticky top-1/2 -translate-y-1/2 z-20 pointer-events-none w-full h-0 overflow-visible px-gutter-lg items-center justify-between">
+          <button type="button" id="btn-prev-chapter" disabled aria-label="Capítulo anterior" class="pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+          </button>
+          <button type="button" id="btn-next-chapter" aria-label="Próximo capítulo" class="pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm hover:shadow-neu-flat dark:hover:shadow-dark-neu-flat active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+
+        <!-- Verses Container (Rendered dynamically from BIBLE_VERSIONS_REGISTRY) -->
+        <div id="verses-container" class="w-full lg:w-1/2 lg:mx-auto px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-24 lg:pb-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Populated by inline script -->
+        </div>
+
+        <!-- Mobile Bottom Segmented Chapter Bar -->
+        <div class="lg:hidden fixed bottom-4 inset-x-4 z-30 pointer-events-none flex items-center justify-center">
+          <div class="pointer-events-auto w-full max-w-sm flex items-center gap-1 p-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-flat dark:shadow-dark-neu-flat" role="group" aria-label="Navegação de capítulo">
+            <button type="button" id="mobile-prev-chapter" disabled aria-label="Capítulo anterior" class="inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+            </button>
+            <button type="button" id="mobile-chapter-pill-btn" aria-label="Selecionar livro e capítulo" class="flex-1 h-10 px-gutter-md rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface font-title text-title-md flex items-center justify-center transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span id="mobile-passage-label" class="truncate">Gênesis 1</span>
+            </button>
+            <button type="button" id="mobile-next-chapter" aria-label="Próximo capítulo" class="inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right Column / Responsive Sheet: Historical & Cultural Context Web Links (Shown only when a verse is clicked) -->
+      <aside id="context-panel" hidden aria-label="Contexto histórico e cultural" class="animate-panel-in fixed inset-x-0 bottom-0 z-40 max-h-[768px] overflow-y-auto rounded-t-lg lg:rounded-none lg:static lg:max-h-none lg:overflow-visible lg:col-span-6 bg-light-surface-container-low dark:bg-dark-surface-container-low shadow-neu-flat dark:shadow-dark-neu-flat flex flex-col" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+
+        <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Contexto Histórico e Cultural</h2>
+              <p id="context-scope-label" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Clique em um versículo para ver fontes externas
+              </p>
+            </div>
+            <button type="button" id="btn-close-context" aria-label="Fechar painel de contexto" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface shrink-0 transition-all duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+              <span>Fechar</span>
+            </button>
+          </div>
+
+          <!-- Theme Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar por tema histórico">
+            <!-- COMPONENT: chip-filter-active -->
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-theme-filter="all" aria-pressed="true" type="button" class="theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Todos</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-theme-filter="antigo-oriente" aria-pressed="false" type="button" class="theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Antigo Oriente</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-theme-filter="arqueologia" aria-pressed="false" type="button" class="theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Arqueologia</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-theme-filter="cultura-lingua" aria-pressed="false" type="button" class="theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Língua e Cultura</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- External Context Link Cards List -->
+        <div id="context-links-container" class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Populated by inline script -->
+        </div>
+
+      </aside>
+
+    </main>
+
+  </div>
+
+  <script>
+    // Entrega os arquivos de dados sem servidor: responde aos fetch() do leitor com os .js da pasta dados/ quando data/bibles/ não estiver acessível (ex: file://)
+    window.BIBLIA = {};
+    (() => {
+      const MANIFEST = {"hebrewFolder": "WLC", "versions": [{"id": "naa", "name": "Nova Almeida Atualizada", "folder": "NAA"}, {"id": "jps", "name": "JPS 1917 (inglês, Antigo Testamento)", "folder": "JPS"}]};
+      const realFetch = window.fetch.bind(window);
+      const scripts = new Map();
+      const load = (key) => {
+        if (!scripts.has(key)) scripts.set(key, new Promise(done => {
+          const s = document.createElement('script');
+          s.src = `dados/${key}.js`;
+          s.onload = s.onerror = done;
+          document.head.appendChild(s);
+        }));
+        return scripts.get(key);
+      };
+      const reply = (data) => data ? new Response(JSON.stringify(data), { headers: { 'Content-Type': 'application/json' } }) : new Response('', { status: 404 });
+      window.fetch = async (url, opts) => {
+        const path = String(url).split('data/bibles/')[1];
+        if (path === undefined) return realFetch(url, opts);
+        try {
+          const res = await realFetch(url, opts);
+          if (res.ok) return res;
+        } catch (_) {}
+        if (path === 'manifest.json') return reply(MANIFEST);
+        const m = path.match(/^([^/]+)\/([^/]+)\/(\d+)\.json$/);
+        if (!m) return reply(null);
+        await load(`${m[1]}/${m[2]}`);
+        return reply(window.BIBLIA[`${m[1]}/${m[2]}`]?.[m[3]]);
+      };
+    })();
+  </script>
+
+  <script>
+    /**
+     * ============================================================================
+     * ESPAÇO RESERVADO PARA ARQUIVOS DE VERSÕES BÍBLICAS (MÓDULO DE DADOS)
+     * ============================================================================
+     * Quando você adicionar arquivos reais das versões bíblicas (ex: ./versions/ara.json,
+     * ./versions/naa.json, ./versions/nvi.json, ./versions/wlc-hebrew.json),
+     * registre cada versão abaixo ou carregue-as via fetch() para popular este objeto.
+     *
+     * Formato esperado por versículo:
+     * {
+     *   verse: number,
+     *   hebrew: string,         // Texto massorético com niqqud
+     *   transliteration: string,// Transliteração fonética intercalada
+     *   translations: {
+     *     [versionId]: string   // Texto na versão correspondente
+     *   }
+     * }
+     */
+    const BIBLE_VERSIONS_REGISTRY = {
+      meta: {
+        book: 'Gênesis',
+        hebrewBook: 'בְּרֵאשִׁית',
+        chapter: 1,
+        availableVersions: [
+          { id: 'naa', name: 'Nova Almeida Atualizada (NAA)', folder: 'NAA', loaded: true },
+          { id: 'jps', name: 'Jewish Publication Society (JPS 1917)', folder: 'JPS', loaded: true }
+        ]
+      },
+      verses: [
+        {
+          verse: 1,
+          hebrew: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃',
+          transliteration: 'Be-re-shit · ba-ra · E-lo-him · et · ha-sha-ma-yim · ve-et · ha-a-rets',
+          translations: {
+            naa: 'No princípio, Deus criou os céus e a terra.',
+            jps: 'In the beginning God created the heaven and the earth.'
+          }
+        },
+        {
+          verse: 2,
+          hebrew: 'וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם׃',
+          transliteration: 'Ve-ha-a-rets · ha-ye-tah · to-hu · va-vo-hu · ve-kho-shekh · al-pe-nei · te-hom · ve-ru-akh · E-lo-him · me-ra-khe-fet · al-pe-nei · ha-ma-yim',
+          translations: {
+            naa: 'A terra estava sem forma e vazia; havia trevas sobre a face do abismo, e o Espírito de Deus se movia sobre as águas.',
+            jps: 'Now the earth was unformed and void, and darkness was upon the face of the deep; and the spirit of God hovered over the face of the waters.'
+          }
+        },
+        {
+          verse: 3,
+          hebrew: 'וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר׃',
+          transliteration: 'Va-yo-mer · E-lo-him · ye-hi · or · va-ye-hi-or',
+          translations: {
+            naa: 'Então Deus disse: — Haja luz! E houve luz.',
+            jps: "And God said: 'Let there be light.' And there was light."
+          }
+        },
+        {
+          verse: 4,
+          hebrew: 'וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ׃',
+          transliteration: 'Va-yar · E-lo-him · et-ha-or · ki-tov · va-yav-del · E-lo-him · bein · ha-or · u-vein · ha-kho-shekh',
+          translations: {
+            naa: 'Deus viu que a luz era boa e fez separação entre a luz e as trevas.',
+            jps: 'And God saw the light, that it was good; and God divided the light from the darkness.'
+          }
+        },
+        {
+          verse: 5,
+          hebrew: 'וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד׃',
+          transliteration: 'Va-yik-ra · E-lo-him · la-or · yom · ve-la-kho-shekh · ka-ra · la-ye-lah · va-ye-hi-e-rev · va-ye-hi-vo-ker · yom · e-khad',
+          translations: {
+            naa: 'Deus chamou à luz "dia" e às trevas, "noite". Houve tarde e manhã: primeiro dia.',
+            jps: 'And God called the light Day, and the darkness He called Night. And there was evening and there was morning, one day.'
+          }
+        }
+      ]
+    };
+
+    /**
+     * Mecanismo de carregamento dinâmico a partir de pastas locais (data/bibles/)
+     * Suporta:
+     *   1) Pasta por versão/livro/capítulo: ../../data/bibles/<PASTA>/<livro>/<capitulo>.json
+     *   2) Arquivo único por versão:        ../../data/bibles/<PASTA>.json (ou <PASTA>/bible.json)
+     */
+    const BIBLE_FOLDER_CONFIG = {
+      basePath: '../../data/bibles',
+      manifestPath: '../../data/bibles/manifest.json',
+      hebrewFolder: 'WLC'
+    };
+
+    const BibleFolderLoader = {
+      chapterCache: new Map(),
+      fullBibleCache: new Map(),
+      fallbackVerses: JSON.parse(JSON.stringify(BIBLE_VERSIONS_REGISTRY.verses)),
+
+      async loadManifest() {
+        try {
+          const res = await fetch(BIBLE_FOLDER_CONFIG.manifestPath);
+          if (!res.ok) return null;
+          const manifest = await res.json();
+          if (manifest.hebrewFolder) {
+            BIBLE_FOLDER_CONFIG.hebrewFolder = manifest.hebrewFolder;
+          }
+          if (Array.isArray(manifest.versions) && manifest.versions.length > 0) {
+            BIBLE_VERSIONS_REGISTRY.meta.availableVersions = manifest.versions.map(v => ({
+              ...v,
+              loaded: true
+            }));
+            this.syncVersionSelects(manifest.versions);
+          }
+          return manifest;
+        } catch (err) {
+          return null;
+        }
+      },
+
+      syncVersionSelects(versions) {
+        const selA = document.getElementById('select-version-primary');
+        const selB = document.getElementById('select-version-secondary');
+        if (!selA || !selB) return;
+
+        const prevA = state.primaryVersion;
+        const prevB = state.secondaryVersion;
+        const optionsHtml = versions
+          .map(v => `<option value="${v.id}" title="${v.name}">${v.id.toUpperCase()}</option>`)
+          .join('');
+
+        selA.innerHTML = optionsHtml;
+        selB.innerHTML = optionsHtml;
+
+        if (versions.some(v => v.id === prevA)) selA.value = prevA;
+        else if (versions[0]) { selA.value = versions[0].id; state.primaryVersion = versions[0].id; }
+
+        if (versions.some(v => v.id === prevB)) selB.value = prevB;
+        else if (versions[1]) { selB.value = versions[1].id; state.secondaryVersion = versions[1].id; }
+        else if (versions[0]) { selB.value = versions[0].id; state.secondaryVersion = versions[0].id; }
+      },
+
+      normalizeChapterData(raw, bookId, chapter) {
+        if (!raw) return null;
+        const list = Array.isArray(raw) ? raw : (Array.isArray(raw.verses) ? raw.verses : null);
+        if (list) {
+          return list.map((item, idx) => {
+            if (typeof item === 'string') {
+              return { verse: idx + 1, text: item };
+            }
+            return {
+              verse: Number(item.verse || item.number || idx + 1),
+              text: item.text || item.translation || '',
+              hebrew: item.hebrew || '',
+              transliteration: item.transliteration || ''
+            };
+          });
+        }
+        // Objeto indexado por número do versículo: { "1": "texto", ... }
+        if (typeof raw === 'object') {
+          return Object.keys(raw)
+            .filter(k => /^\d+$/.test(k))
+            .sort((a, b) => Number(a) - Number(b))
+            .map(k => ({ verse: Number(k), text: String(raw[k]) }));
+        }
+        return null;
+      },
+
+      getBookMatchInfo(bookId) {
+        const map = {
+          gn: { num: '1', osis: 'Gen' }, ex: { num: '2', osis: 'Exod' }, lv: { num: '3', osis: 'Lev' },
+          nm: { num: '4', osis: 'Num' }, dt: { num: '5', osis: 'Deut' }, sl: { num: '19', osis: 'Ps' },
+          pv: { num: '20', osis: 'Prov' }, is: { num: '23', osis: 'Isa' }, mt: { num: '40', osis: 'Matt' },
+          mc: { num: '41', osis: 'Mark' }, lc: { num: '42', osis: 'Luke' }, joao: { num: '43', osis: 'John' },
+          at: { num: '44', osis: 'Acts' }, rm: { num: '45', osis: 'Rom' }, '1co': { num: '46', osis: '1Cor' },
+          ap: { num: '66', osis: 'Rev' }
+        };
+        return map[bookId.toLowerCase()] || { num: '', osis: bookId };
+      },
+
+      parseXmlDocument(xmlText) {
+        const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+        if (doc.querySelector('parsererror')) return null;
+        return doc;
+      },
+
+      extractVersesFromXmlNode(containerNode) {
+        if (!containerNode) return null;
+        const verseNodes = containerNode.querySelectorAll('verse, VERS, v');
+        if (!verseNodes.length) return null;
+
+        const verses = [];
+        verseNodes.forEach((node, idx) => {
+          const osisId = node.getAttribute('osisID') || '';
+          const osisVerse = osisId.includes('.') ? osisId.split('.').pop() : '';
+          const numAttr = node.getAttribute('number') || node.getAttribute('vnumber') || node.getAttribute('n') || node.getAttribute('verse') || osisVerse;
+          const verseNum = Number(numAttr || idx + 1);
+
+          // Suporta palavras em <w> (comum em XML hebraico/OSIS) ou texto direto
+          const wordNodes = node.querySelectorAll('w');
+          const rawText = wordNodes.length > 0
+            ? Array.from(wordNodes).map(w => w.textContent.trim()).filter(Boolean).join(' ')
+            : node.textContent.replace(/\s+/g, ' ').trim();
+
+          if (!rawText) return;
+
+          const hebrewAttr = node.getAttribute('hebrew') || '';
+          const translitAttr = node.getAttribute('transliteration') || '';
+          verses.push({
+            verse: verseNum,
+            text: rawText,
+            hebrew: hebrewAttr || (/[\u0590-\u05FF]/.test(rawText) ? rawText : ''),
+            transliteration: translitAttr
+          });
+        });
+
+        return verses.length > 0 ? verses : null;
+      },
+
+      extractChapterFromFullXml(xmlDoc, bookId, chapter) {
+        if (!xmlDoc) return null;
+        const info = this.getBookMatchInfo(bookId);
+        const chStr = String(chapter);
+        const bookLower = bookId.toLowerCase();
+        const osisLower = info.osis.toLowerCase();
+
+        // Procura o nó do livro (Zefania <BIBLEBOOK>, OSIS <div type="book">, genérico <book>/<b>)
+        const bookCandidates = xmlDoc.querySelectorAll('BIBLEBOOK, div[type="book"], book, b');
+        let matchedBook = null;
+        for (const b of bookCandidates) {
+          const bnum = (b.getAttribute('bnumber') || b.getAttribute('number') || b.getAttribute('n') || '').trim();
+          const bid = (b.getAttribute('osisID') || b.getAttribute('id') || b.getAttribute('abbrev') || b.getAttribute('bsname') || '').toLowerCase();
+          if ((info.num && bnum === info.num) || bid === bookLower || bid === osisLower) {
+            matchedBook = b;
+            break;
+          }
+        }
+        if (!matchedBook) return null;
+
+        // Procura o capítulo dentro do livro
+        const chapterCandidates = matchedBook.querySelectorAll('CHAPTER, chapter, c');
+        let matchedChapter = null;
+        for (const c of chapterCandidates) {
+          const cnum = (c.getAttribute('cnumber') || c.getAttribute('number') || c.getAttribute('n') || '').trim();
+          const cOsis = (c.getAttribute('osisID') || '').split('.').pop();
+          if (cnum === chStr || cOsis === chStr) {
+            matchedChapter = c;
+            break;
+          }
+        }
+
+        return this.extractVersesFromXmlNode(matchedChapter);
+      },
+
+      extractChapterFromFullBible(bibleData, bookId, chapter) {
+        if (!bibleData) return null;
+        if (bibleData.nodeType === 9) {
+          return this.extractChapterFromFullXml(bibleData, bookId, chapter);
+        }
+        const chIdx = Number(chapter) - 1;
+        // Formato array de livros: [{ abbrev: "gn", chapters: [[...]] }]
+        if (Array.isArray(bibleData)) {
+          const bookObj = bibleData.find(b =>
+            (b.abbrev && b.abbrev.toLowerCase() === bookId.toLowerCase()) ||
+            (b.id && b.id.toLowerCase() === bookId.toLowerCase())
+          );
+          if (bookObj && Array.isArray(bookObj.chapters) && bookObj.chapters[chIdx]) {
+            return this.normalizeChapterData(bookObj.chapters[chIdx], bookId, chapter);
+          }
+          return null;
+        }
+        // Formato objeto por sigla: { "gn": { "1": [...] } } ou { "gn": [[...]] }
+        const bookData = bibleData[bookId] || bibleData[bookId.toLowerCase()] || bibleData[bookId.toUpperCase()];
+        if (!bookData) return null;
+        const chData = Array.isArray(bookData) ? bookData[chIdx] : (bookData[String(chapter)] || bookData[chapter]);
+        return this.normalizeChapterData(chData, bookId, chapter);
+      },
+
+      async fetchVersionChapter(folderName, bookId, chapter) {
+        const cacheKey = `${folderName}:${bookId}:${chapter}`;
+        if (this.chapterCache.has(cacheKey)) {
+          return this.chapterCache.get(cacheKey);
+        }
+
+        // Tentativa 1: arquivo por capítulo (.json ou .xml) -> data/bibles/<PASTA>/<livro>/<capitulo>.(json|xml)
+        for (const ext of ['json', 'xml']) {
+          const chapterUrl = `${BIBLE_FOLDER_CONFIG.basePath}/${folderName}/${bookId}/${chapter}.${ext}`;
+          try {
+            const res = await fetch(chapterUrl);
+            if (res.ok) {
+              let normalized = null;
+              if (ext === 'json') {
+                normalized = this.normalizeChapterData(await res.json(), bookId, chapter);
+              } else {
+                const xmlDoc = this.parseXmlDocument(await res.text());
+                normalized = this.extractVersesFromXmlNode(xmlDoc);
+              }
+              if (normalized) {
+                this.chapterCache.set(cacheKey, normalized);
+                return normalized;
+              }
+            }
+          } catch (e) {}
+        }
+
+        // Tentativa 2: arquivo único da versão (.json ou .xml) -> data/bibles/<PASTA>.(json|xml) ou <PASTA>/bible.(json|xml)
+        if (!this.fullBibleCache.has(folderName)) {
+          let loadedBible = null;
+          for (const candidate of [
+            { url: `${BIBLE_FOLDER_CONFIG.basePath}/${folderName}.json`, type: 'json' },
+            { url: `${BIBLE_FOLDER_CONFIG.basePath}/${folderName}/bible.json`, type: 'json' },
+            { url: `${BIBLE_FOLDER_CONFIG.basePath}/${folderName}.xml`, type: 'xml' },
+            { url: `${BIBLE_FOLDER_CONFIG.basePath}/${folderName}/bible.xml`, type: 'xml' }
+          ]) {
+            try {
+              const res = await fetch(candidate.url);
+              if (res.ok) {
+                loadedBible = candidate.type === 'json'
+                  ? await res.json()
+                  : this.parseXmlDocument(await res.text());
+                if (loadedBible) break;
+              }
+            } catch (e) {}
+          }
+          this.fullBibleCache.set(folderName, loadedBible);
+        }
+
+        const fullBible = this.fullBibleCache.get(folderName);
+        if (fullBible) {
+          const extracted = this.extractChapterFromFullBible(fullBible, bookId, chapter);
+          if (extracted) {
+            this.chapterCache.set(cacheKey, extracted);
+            return extracted;
+          }
+        }
+
+        return null;
+      },
+
+      async loadPassage(bookId, chapter) {
+        const versionsToLoad = BIBLE_VERSIONS_REGISTRY.meta.availableVersions.filter(
+          v => v.id === state.primaryVersion || v.id === state.secondaryVersion
+        );
+
+        const [hebrewVerses, ...loadedVersions] = await Promise.all([
+          this.fetchVersionChapter(BIBLE_FOLDER_CONFIG.hebrewFolder, bookId, chapter),
+          ...versionsToLoad.map(v =>
+            this.fetchVersionChapter(v.folder || v.id.toUpperCase(), bookId, chapter)
+              .then(verses => ({ id: v.id, verses }))
+          )
+        ]);
+
+        const hasExternalData = hebrewVerses || loadedVersions.some(v => v.verses && v.verses.length > 0);
+
+        if (!hasExternalData) {
+          // Mantém fallback embutido apenas para Gn 1 quando aberto sem servidor HTTP
+          if (bookId === 'gn' && Number(chapter) === 1) {
+            BIBLE_VERSIONS_REGISTRY.verses = this.fallbackVerses;
+          }
+          return false;
+        }
+
+        const verseMap = new Map();
+        const ensureVerse = (num) => {
+          if (!verseMap.has(num)) {
+            verseMap.set(num, { verse: num, hebrew: '', transliteration: '', translations: {} });
+          }
+          return verseMap.get(num);
+        };
+
+        if (hebrewVerses) {
+          hebrewVerses.forEach(item => {
+            const v = ensureVerse(item.verse);
+            v.hebrew = item.hebrew || item.text || '';
+            v.transliteration = item.transliteration || '';
+          });
+        }
+
+        loadedVersions.forEach(({ id, verses }) => {
+          if (!verses) return;
+          verses.forEach(item => {
+            const v = ensureVerse(item.verse);
+            v.translations[id] = item.text || '';
+          });
+        });
+
+        BIBLE_VERSIONS_REGISTRY.verses = Array.from(verseMap.values()).sort((a, b) => a.verse - b.verse);
+        return true;
+      }
+    };
+
+    /**
+     * Curated external web links for historical and cultural context (replaces rabbinic commentary pane)
+     */
+    const HISTORICAL_CONTEXT_LINKS = [
+      {
+        id: 'ctx-1',
+        verses: [1, 2],
+        verseLabel: 'Gn 1:1–2',
+        theme: 'antigo-oriente',
+        themeLabel: 'Antigo Oriente',
+        domain: 'thetorah.com',
+        title: 'Cosmologia de Gênesis 1 diante do Enuma Elish mesopotâmico',
+        summary: 'Comparação histórica entre o relato bíblico da criação e os mitos cosmogônicos da Babilônia, destacando a desmitologização das águas primordiais.',
+        url: 'https://www.thetorah.com'
+      },
+      {
+        id: 'ctx-2',
+        verses: [1],
+        verseLabel: 'Gn 1:1',
+        theme: 'cultura-lingua',
+        themeLabel: 'Língua e Cultura',
+        domain: 'bibleodyssey.org',
+        title: 'A sintaxe de Bereshit: "No princípio" ou "Quando Deus começou a criar"?',
+        summary: 'Estudo gramatical sobre o estado construto em hebraico clássico e como traduções antigas interpretavam a primeira oração da Torá.',
+        url: 'https://www.bibleodyssey.org'
+      },
+      {
+        id: 'ctx-3',
+        verses: [2],
+        verseLabel: 'Gn 1:2',
+        theme: 'arqueologia',
+        themeLabel: 'Arqueologia',
+        domain: 'biblicalarchaeology.org',
+        title: 'Tehom e os oceanos cósmicos na iconografia do Levante',
+        summary: 'Evidências arqueológicas de Ugarit e da Síria antiga sobre o termo "abismo" (tehom) e a soberania divina sobre o caos aquático.',
+        url: 'https://www.biblicalarchaeology.org'
+      },
+      {
+        id: 'ctx-4',
+        verses: [3, 4],
+        verseLabel: 'Gn 1:3–4',
+        theme: 'antigo-oriente',
+        themeLabel: 'Antigo Oriente',
+        domain: 'worldhistory.org',
+        title: 'Criação pela palavra: paralelos em Mênfis e no Antigo Egito',
+        summary: 'Contexto cultural sobre a teologia menfita da criação pelo discurso divino e suas diferenças conceituais em relação ao texto hebraico.',
+        url: 'https://www.worldhistory.org'
+      },
+      {
+        id: 'ctx-5',
+        verses: [5],
+        verseLabel: 'Gn 1:5',
+        theme: 'cultura-lingua',
+        themeLabel: 'Língua e Cultura',
+        domain: 'sefaria.org',
+        title: 'Contagem do dia a partir do entardecer na cultura israelita',
+        summary: 'Por que a fórmula "houve tarde e manhã" reflete o calendário lunar e a organização cotidiana do tempo no Israel antigo.',
+        url: 'https://www.sefaria.org'
+      }
+    ];
+
+    // Application state
+    const state = {
+      selectedVerse: null, // null = nenhum versículo ativo inicialmente
+      viewMode: 'interlinear', // 'interlinear' | 'compare'
+      languageMode: 'both', // 'both' | 'hebrew' | 'translation'
+      layoutMode: 'stacked', // 'stacked' | 'side-by-side'
+      fontScale: 0, // -1 | 0 | 1
+      showVowels: true,
+      showCantillation: true,
+      primaryVersion: 'naa',
+      secondaryVersion: 'jps',
+      themeFilter: 'all',
+      searchQuery: ''
+    };
+
+    const readerSection = document.getElementById('reader-section');
+    const contextPanel = document.getElementById('context-panel');
+    const versesContainer = document.getElementById('verses-container');
+    const contextContainer = document.getElementById('context-links-container');
+    const contextScopeLabel = document.getElementById('context-scope-label');
+    const compareWrapper = document.getElementById('compare-version-wrapper');
+    const selectPrimary = document.getElementById('select-version-primary');
+    const selectSecondary = document.getElementById('select-version-secondary');
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeRegExp(str) {
+      return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+
+    function highlightMatch(text, query) {
+      const safe = escapeHtml(text || '');
+      const q = (query || '').trim();
+      if (!q) return safe;
+      const re = new RegExp(`(${escapeRegExp(escapeHtml(q))})`, 'gi');
+      return safe.replace(
+        re,
+        '<mark class="bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container rounded-sm">$1</mark>'
+      );
+    }
+
+    function renderVerses() {
+      const rawQuery = state.searchQuery.trim();
+      const q = rawQuery.toLowerCase();
+      const qNoNiqqud = rawQuery.replace(/[\u0591-\u05C7]/g, '');
+      const filteredVerses = BIBLE_VERSIONS_REGISTRY.verses.filter(v => {
+        if (!q) return true;
+        const primaryTxt = (v.translations[state.primaryVersion] || '').toLowerCase();
+        const secondaryTxt = (v.translations[state.secondaryVersion] || '').toLowerCase();
+        const hebrewNoNiqqud = (v.hebrew || '').replace(/[\u0591-\u05C7]/g, '');
+        return (
+          (v.hebrew || '').includes(rawQuery) ||
+          (qNoNiqqud && hebrewNoNiqqud.includes(qNoNiqqud)) ||
+          primaryTxt.includes(q) ||
+          (state.viewMode === 'compare' && secondaryTxt.includes(q))
+        );
+      });
+
+      if (filteredVerses.length === 0) {
+        versesContainer.innerHTML = `
+          <div class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-inset dark:shadow-dark-neu-inset p-gutter-lg text-center">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Nenhum versículo encontrado para "${escapeHtml(rawQuery)}".
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      const showHebrew = state.languageMode === 'both' || state.languageMode === 'hebrew';
+      const showTranslation = state.languageMode === 'both' || state.languageMode === 'translation';
+      const isSideBySide = (state.layoutMode === 'side-tr-he' || state.layoutMode === 'side-he-tr') && showHebrew && showTranslation;
+      const isHebrewFirst = state.layoutMode === 'side-he-tr';
+
+      const hebrewSizeClass = state.fontScale === -1 ? 'text-xl' : state.fontScale === 1 ? 'text-3xl' : 'text-2xl';
+      const interlinearSizeClass = state.fontScale === -1 ? 'text-body-lg' : state.fontScale === 1 ? 'text-headline-md' : 'text-title-lg';
+      const compareSizeClass = state.fontScale === -1 ? 'text-body-md' : state.fontScale === 1 ? 'text-title-lg' : 'text-body-lg';
+
+      versesContainer.innerHTML = filteredVerses.map(v => {
+        const isSelected = state.selectedVerse === v.verse;
+        const containerClasses = isSelected
+          ? 'bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-inset dark:shadow-dark-neu-inset focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+          : 'bg-transparent hover:bg-light-surface-container-lowest/60 dark:hover:bg-dark-surface-container-lowest/60 hover:shadow-neu-xs dark:hover:shadow-dark-neu-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+        const hebrewOrderClass = isSideBySide ? (isHebrewFirst ? 'md:order-1' : 'md:order-2') : '';
+        const translationOrderClass = isSideBySide ? (isHebrewFirst ? 'md:order-2' : 'md:order-1') : (showHebrew ? 'pt-gutter-xs' : '');
+
+        let hebrewText = v.hebrew || '';
+        if (!state.showCantillation) {
+          hebrewText = hebrewText.replace(/[\u0591-\u05AF]/g, '');
+        }
+        if (!state.showVowels) {
+          hebrewText = hebrewText.replace(/[\u05B0-\u05BD\u05BF\u05C1-\u05C2\u05C4-\u05C5\u05C7]/g, '');
+        }
+        const hebrewHtml = highlightMatch(hebrewText, rawQuery);
+        const hebrewBlock = showHebrew ? `
+          <div class="flex flex-col gap-gutter-xs ${hebrewOrderClass}" dir="rtl">
+            <p class="font-hebrew ${hebrewSizeClass} text-light-on-surface dark:text-dark-on-surface text-right">${hebrewHtml}</p>
+          </div>
+        ` : '';
+
+        let bodyHtml = '';
+        if (state.viewMode === 'interlinear') {
+          const translationBlock = showTranslation ? `
+            <p class="font-body ${interlinearSizeClass} font-normal text-light-on-surface dark:text-dark-on-surface text-pretty ${translationOrderClass}">
+              ${highlightMatch(v.translations[state.primaryVersion], rawQuery)}
+            </p>
+          ` : '';
+          bodyHtml = isSideBySide ? `
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-start">
+              ${hebrewBlock}
+              ${translationBlock}
+            </div>
+          ` : `
+            <div class="flex flex-col gap-gutter-sm">
+              ${hebrewBlock}
+              ${translationBlock}
+            </div>
+          `;
+        } else {
+          // compare mode
+          const compareBlock = showTranslation ? `
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md ${showHebrew ? 'pt-gutter-sm' : ''}">
+              <div class="rounded-md bg-light-surface-container-low/60 dark:bg-dark-surface-container-low/60 p-gutter-sm shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm">
+                <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary uppercase block mb-gutter-xs">${state.primaryVersion}</span>
+                <p class="font-body ${compareSizeClass} text-light-on-surface dark:text-dark-on-surface text-pretty">${highlightMatch(v.translations[state.primaryVersion], rawQuery)}</p>
+              </div>
+              <div class="rounded-md bg-light-surface-container-low/60 dark:bg-dark-surface-container-low/60 p-gutter-sm shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm">
+                <span class="font-mono text-mono-sm text-light-tertiary dark:text-dark-tertiary uppercase block mb-gutter-xs">${state.secondaryVersion}</span>
+                <p class="font-body ${compareSizeClass} text-light-on-surface dark:text-dark-on-surface text-pretty">${highlightMatch(v.translations[state.secondaryVersion], rawQuery)}</p>
+              </div>
+            </div>
+          ` : '';
+          bodyHtml = `
+            <div class="flex flex-col gap-gutter-md">
+              ${hebrewBlock}
+              ${compareBlock}
+            </div>
+          `;
+        }
+
+        return `
+          <article
+            data-verse="${v.verse}"
+            role="button"
+            tabindex="0"
+            aria-pressed="${isSelected ? 'true' : 'false'}"
+            class="verse-row cursor-pointer rounded-lg p-gutter-md transition-all duration-state-change ease-state-change active:scale-[0.995] ${containerClasses}"
+          >
+            <div class="flex items-start gap-gutter-md">
+              <span class="font-mono text-body-md tabular-nums shrink-0 w-6 pt-0.5 text-center bg-transparent ${
+                isSelected
+                  ? 'text-light-primary dark:text-dark-primary font-semibold'
+                  : 'text-light-on-surface-variant dark:text-dark-on-surface-variant'
+              }">${v.verse}</span>
+              <div class="flex-1 min-w-0">
+                ${bodyHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.verse-row').forEach(el => {
+        el.addEventListener('click', () => {
+          const vNum = Number(el.dataset.verse);
+          state.selectedVerse = state.selectedVerse === vNum ? null : vNum;
+          renderVerses();
+          renderContextLinks();
+        });
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            el.click();
+          }
+        });
+      });
+    }
+
+    function renderContextLinks() {
+      if (state.selectedVerse === null) {
+        contextPanel.hidden = true;
+        readerSection.classList.add('lg:col-span-12');
+        readerSection.classList.remove('lg:col-span-6');
+        versesContainer.classList.add('lg:w-1/2', 'lg:mx-auto');
+        return;
+      }
+
+      contextPanel.hidden = false;
+      readerSection.classList.remove('lg:col-span-12');
+      readerSection.classList.add('lg:col-span-6');
+      versesContainer.classList.remove('lg:w-1/2', 'lg:mx-auto');
+
+      const links = HISTORICAL_CONTEXT_LINKS.filter(item => {
+        const matchesVerse = item.verses.includes(state.selectedVerse);
+        const matchesTheme = state.themeFilter === 'all' || item.theme === state.themeFilter;
+        return matchesVerse && matchesTheme;
+      });
+
+      contextScopeLabel.textContent = `Fontes externas para Gênesis 1:${state.selectedVerse} (${links.length})`;
+
+      if (links.length === 0) {
+        contextContainer.innerHTML = `
+          <div class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-inset dark:shadow-dark-neu-inset p-gutter-lg text-center">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Nenhum link cadastrado para este filtro. Limpe o filtro ou selecione outro versículo.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      contextContainer.innerHTML = links.map((link, idx) => `
+        <!-- COMPONENT: card-action -->
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          style="--stagger-delay: ${Math.min(idx, 5) * 40}ms"
+          class="animate-card-in rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm hover:shadow-neu-flat dark:hover:shadow-dark-neu-flat p-gutter-md flex flex-col gap-gutter-sm transition-all duration-state-change ease-state-change"
+        >
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-tertiary dark:text-dark-tertiary" data-design-text-token="mono-md">${link.domain}</span>
+                <span class="text-light-outline-variant dark:text-dark-outline-variant" aria-hidden="true">·</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">${link.verseLabel}</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="title-lg">${link.title}</h3>
+            </div>
+          </header>
+          <div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">${link.summary}</p>
+          </div>
+          <footer class="pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">${link.themeLabel}</span>
+            <a
+              href="${link.url}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded"
+            >
+              <span data-design-text-token="label-lg">Abrir fonte externa</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    // Event listeners: View Mode Tabs
+    document.querySelectorAll('.view-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        state.viewMode = tab.dataset.viewMode;
+        document.querySelectorAll('.view-tab').forEach(t => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.setAttribute('tabindex', active ? '0' : '-1');
+          t.className = active
+            ? 'view-tab px-gutter-md py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary font-label text-label-lg transition-all duration-state-change ease-state-change'
+            : 'view-tab px-gutter-md py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change';
+        });
+        compareWrapper.classList.toggle('hidden', state.viewMode !== 'compare');
+        renderVerses();
+      });
+    });
+
+    // Event listeners: Theme filter chips
+    document.querySelectorAll('.theme-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        state.themeFilter = chip.dataset.themeFilter;
+        document.querySelectorAll('.theme-chip').forEach(c => {
+          const active = c === chip;
+          c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (active) {
+            c.className = 'theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+          } else {
+            c.className = 'theme-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+          }
+        });
+        renderContextLinks();
+      });
+    });
+
+    // Event listener: Close context panel and deactivate verse
+    document.getElementById('btn-close-context').addEventListener('click', () => {
+      state.selectedVerse = null;
+      renderVerses();
+      renderContextLinks();
+    });
+
+    // Event listener: Toggle light/dark mode
+    const btnTheme = document.getElementById('btn-toggle-theme');
+    const themeIcon = document.getElementById('theme-icon');
+    btnTheme.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      try {
+        localStorage.setItem('mikraot-theme', isDark ? 'dark' : 'light');
+      } catch (e) {}
+    });
+
+    // Event listeners: Sefaria-style Display Menu ("A")
+    const btnDisplayMenu = document.getElementById('btn-display-menu');
+    const displayMenuPopover = document.getElementById('display-menu-popover');
+    let displayMenuOpen = false;
+
+    function toggleDisplayMenu(force) {
+      displayMenuOpen = typeof force === 'boolean' ? force : !displayMenuOpen;
+      displayMenuPopover.hidden = !displayMenuOpen;
+      btnDisplayMenu.setAttribute('aria-expanded', displayMenuOpen ? 'true' : 'false');
+    }
+
+    btnDisplayMenu.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (typeof togglePopover === 'function' && popState.open) togglePopover(false);
+      toggleDisplayMenu();
+    });
+
+    displayMenuPopover.addEventListener('click', (e) => {
+      e.stopPropagation();
+    });
+
+    document.querySelectorAll('.lang-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.languageMode = btn.dataset.langMode;
+        document.querySelectorAll('.lang-mode-btn').forEach(b => {
+          const active = b === btn;
+          b.setAttribute('aria-checked', active ? 'true' : 'false');
+          b.className = active
+            ? 'lang-mode-btn w-full px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs flex items-center justify-between gap-gutter-sm font-body text-body-md font-bold transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+            : 'lang-mode-btn w-full px-gutter-md py-2 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface dark:text-dark-on-surface flex items-center justify-between gap-gutter-sm font-body text-body-md transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+          const dot = b.querySelector('.lang-radio-dot');
+          if (dot) {
+            if (active) {
+              dot.className = 'lang-radio-dot w-5 h-5 rounded-full bg-light-on-primary dark:bg-dark-on-primary text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0';
+              dot.innerHTML = '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>';
+            } else {
+              dot.className = 'lang-radio-dot w-5 h-5 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm flex items-center justify-center shrink-0';
+              dot.innerHTML = '';
+            }
+          }
+        });
+        renderVerses();
+      });
+    });
+
+    document.querySelectorAll('.layout-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.layoutMode = btn.dataset.layoutMode;
+        document.querySelectorAll('.layout-mode-btn').forEach(b => {
+          const active = b === btn;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.className = active
+            ? 'layout-mode-btn py-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary flex items-center justify-center transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+            : 'layout-mode-btn py-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface flex items-center justify-center transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+        });
+        renderVerses();
+      });
+    });
+
+    const btnFontDec = document.getElementById('btn-font-dec');
+    const btnFontInc = document.getElementById('btn-font-inc');
+
+    function updateFontButtons() {
+      btnFontDec.disabled = state.fontScale <= -1;
+      btnFontInc.disabled = state.fontScale >= 1;
+      btnFontDec.classList.toggle('opacity-40', state.fontScale <= -1);
+      btnFontInc.classList.toggle('opacity-40', state.fontScale >= 1);
+    }
+
+    btnFontDec.addEventListener('click', () => {
+      if (state.fontScale > -1) {
+        state.fontScale -= 1;
+        updateFontButtons();
+        renderVerses();
+      }
+    });
+
+    btnFontInc.addEventListener('click', () => {
+      if (state.fontScale < 1) {
+        state.fontScale += 1;
+        updateFontButtons();
+        renderVerses();
+      }
+    });
+
+    const btnToggleVowels = document.getElementById('btn-toggle-vowels');
+    btnToggleVowels.addEventListener('click', () => {
+      state.showVowels = !state.showVowels;
+      btnToggleVowels.setAttribute('aria-checked', state.showVowels ? 'true' : 'false');
+      btnToggleVowels.className = state.showVowels
+        ? 'w-11 h-6 rounded-full bg-light-primary dark:bg-dark-primary shadow-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'w-11 h-6 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+      renderVerses();
+    });
+
+    const btnToggleCantillation = document.getElementById('btn-toggle-cantillation');
+    btnToggleCantillation.addEventListener('click', () => {
+      state.showCantillation = !state.showCantillation;
+      btnToggleCantillation.setAttribute('aria-checked', state.showCantillation ? 'true' : 'false');
+      btnToggleCantillation.className = state.showCantillation
+        ? 'w-11 h-6 rounded-full bg-light-primary dark:bg-dark-primary shadow-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-end focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'w-11 h-6 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm p-0.5 transition-all duration-state-change ease-state-change flex items-center justify-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+      renderVerses();
+    });
+
+    // Event listeners: Version selectors
+    selectPrimary.addEventListener('change', async (e) => {
+      state.primaryVersion = e.target.value;
+      await BibleFolderLoader.loadPassage(popState.activeBookId, popState.chapter);
+      renderVerses();
+    });
+    selectSecondary.addEventListener('change', async (e) => {
+      state.secondaryVersion = e.target.value;
+      await BibleFolderLoader.loadPassage(popState.activeBookId, popState.chapter);
+      renderVerses();
+    });
+
+    // Event listener: Search
+    document.getElementById('search-passage').addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      renderVerses();
+    });
+
+    // Quick Book & Chapter Selector Popover (Header)
+    const QUICK_BOOKS_CATALOG = {
+      ot: [
+        { id: 'gn', name: 'Gênesis', hebrew: 'בְּרֵאשִׁית', chapters: 50 },
+        { id: 'ex', name: 'Êxodo', hebrew: 'שְׁמוֹת', chapters: 40 },
+        { id: 'lv', name: 'Levítico', hebrew: 'וַיִּקְרָא', chapters: 27 },
+        { id: 'nm', name: 'Números', hebrew: 'בְּמִדְבַּר', chapters: 36 },
+        { id: 'dt', name: 'Deuteronômio', hebrew: 'דְּבָרִים', chapters: 34 },
+        { id: 'sl', name: 'Salmos', hebrew: 'תְּהִלִּים', chapters: 150 },
+        { id: 'pv', name: 'Provérbios', hebrew: 'מִשְׁלֵי', chapters: 31 },
+        { id: 'is', name: 'Isaías', hebrew: 'יְשַׁעְיָהוּ', chapters: 66 }
+      ],
+      nt: [
+        { id: 'mt', name: 'Mateus', hebrew: 'Ματθαῖον', chapters: 28 },
+        { id: 'mc', name: 'Marcos', hebrew: 'Μᾶρκον', chapters: 16 },
+        { id: 'lc', name: 'Lucas', hebrew: 'Λουκᾶν', chapters: 24 },
+        { id: 'joao', name: 'João', hebrew: 'Ἰωάννην', chapters: 21 },
+        { id: 'at', name: 'Atos', hebrew: 'Πράξεις', chapters: 28 },
+        { id: 'rm', name: 'Romanos', hebrew: 'Ῥωμαίους', chapters: 16 },
+        { id: '1co', name: '1 Coríntios', hebrew: 'Κορινθίους Α', chapters: 16 },
+        { id: 'ap', name: 'Apocalipse', hebrew: 'Ἀποκάλυψις', chapters: 22 }
+      ]
+    };
+
+    const popState = {
+      open: false,
+      testament: 'ot',
+      bookId: 'gn',
+      activeBookId: 'gn',
+      chapter: 1
+    };
+
+    const btnBookSelector = document.getElementById('btn-book-selector');
+    const bookPopover = document.getElementById('book-chapter-popover');
+    const popBooksList = document.getElementById('pop-books-list');
+    const popChaptersGrid = document.getElementById('pop-chapters-grid');
+    const popSelectedName = document.getElementById('pop-selected-book-name');
+    const headerPassageLabel = document.getElementById('header-passage-label');
+    const headerPassageHebrew = document.getElementById('header-passage-hebrew');
+    const readerChapterTitle = document.getElementById('reader-chapter-title');
+    const readerChapterHebrew = document.getElementById('reader-chapter-hebrew');
+    const btnPrevChapter = document.getElementById('btn-prev-chapter');
+    const btnNextChapter = document.getElementById('btn-next-chapter');
+    const mobilePrevChapter = document.getElementById('mobile-prev-chapter');
+    const mobileNextChapter = document.getElementById('mobile-next-chapter');
+    const mobileChapterPillBtn = document.getElementById('mobile-chapter-pill-btn');
+    const mobilePassageLabel = document.getElementById('mobile-passage-label');
+
+    function getActiveBook() {
+      const allBooks = [...QUICK_BOOKS_CATALOG.ot, ...QUICK_BOOKS_CATALOG.nt];
+      return allBooks.find(b => b.id === popState.activeBookId) || QUICK_BOOKS_CATALOG.ot[0];
+    }
+
+    function updateChapterNavButtons() {
+      const activeBook = getActiveBook();
+      const atStart = popState.chapter <= 1;
+      const atEnd = popState.chapter >= activeBook.chapters;
+
+      btnPrevChapter.disabled = atStart;
+      btnPrevChapter.className = atStart
+        ? 'pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm hover:shadow-neu-flat dark:hover:shadow-dark-neu-flat active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+      btnNextChapter.disabled = atEnd;
+      btnNextChapter.className = atEnd
+        ? 'pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'pointer-events-auto inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm hover:shadow-neu-flat dark:hover:shadow-dark-neu-flat active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+      mobilePrevChapter.disabled = atStart;
+      mobilePrevChapter.className = atStart
+        ? 'inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+      mobileNextChapter.disabled = atEnd;
+      mobileNextChapter.className = atEnd
+        ? 'inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+    }
+
+    async function setPassage(book, chapter) {
+      popState.activeBookId = book.id;
+      popState.bookId = book.id;
+      popState.chapter = Math.max(1, Math.min(book.chapters, chapter));
+      const titleText = `${book.name} ${popState.chapter}`;
+      headerPassageLabel.textContent = titleText;
+      headerPassageHebrew.textContent = book.hebrew;
+      readerChapterTitle.textContent = titleText;
+      readerChapterHebrew.textContent = book.hebrew;
+      mobilePassageLabel.textContent = titleText;
+      updateChapterNavButtons();
+      if (popState.open) renderPopover();
+      await BibleFolderLoader.loadPassage(popState.activeBookId, popState.chapter);
+      renderVerses();
+      readerChapterTitle.classList.remove('animate-chapter-in');
+      readerChapterHebrew.classList.remove('animate-chapter-in');
+      versesContainer.classList.remove('animate-chapter-in');
+      void versesContainer.offsetWidth;
+      readerChapterTitle.classList.add('animate-chapter-in');
+      readerChapterHebrew.classList.add('animate-chapter-in');
+      versesContainer.classList.add('animate-chapter-in');
+    }
+
+    function goPrevChapter() {
+      const book = getActiveBook();
+      if (popState.chapter > 1) setPassage(book, popState.chapter - 1);
+    }
+
+    function goNextChapter() {
+      const book = getActiveBook();
+      if (popState.chapter < book.chapters) setPassage(book, popState.chapter + 1);
+    }
+
+    btnPrevChapter.addEventListener('click', goPrevChapter);
+    btnNextChapter.addEventListener('click', goNextChapter);
+    mobilePrevChapter.addEventListener('click', goPrevChapter);
+    mobileNextChapter.addEventListener('click', goNextChapter);
+    mobileChapterPillBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (displayMenuOpen) toggleDisplayMenu(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      togglePopover(true);
+    });
+
+    function renderPopover() {
+      const books = QUICK_BOOKS_CATALOG[popState.testament];
+      const activeBook = books.find(b => b.id === popState.bookId) || books[0];
+      popState.bookId = activeBook.id;
+
+      popBooksList.innerHTML = books.map(b => {
+        const active = b.id === activeBook.id;
+        return `
+          <button
+            type="button"
+            data-pop-book="${b.id}"
+            class="pop-book-btn w-full text-left px-gutter-sm py-1.5 rounded font-body text-body-sm flex items-center justify-between gap-gutter-xs transition-all duration-state-change ${
+              active
+                ? 'bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary font-bold'
+                : 'text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-lowest/50 dark:hover:bg-dark-surface-container-lowest/50'
+            }"
+          >
+            <span class="truncate">${b.name}</span>
+          </button>
+        `;
+      }).join('');
+
+      popSelectedName.textContent = activeBook.name;
+
+      const maxCh = Math.min(activeBook.chapters, 30);
+      let chHtml = '';
+      for (let i = 1; i <= maxCh; i++) {
+        const isCurrent = i === popState.chapter && activeBook.id === popState.activeBookId;
+        chHtml += `
+          <button
+            type="button"
+            data-pop-chapter="${i}"
+            class="pop-chapter-btn h-8 rounded font-mono text-mono-sm tabular-nums transition-all duration-state-change ${
+              isCurrent
+                ? 'bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs'
+                : 'bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm text-light-on-surface dark:text-dark-on-surface'
+            }"
+          >${i}</button>
+        `;
+      }
+      popChaptersGrid.innerHTML = chHtml;
+
+      popBooksList.querySelectorAll('.pop-book-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          popState.bookId = btn.dataset.popBook;
+          renderPopover();
+        });
+      });
+
+      popChaptersGrid.querySelectorAll('.pop-chapter-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setPassage(activeBook, Number(btn.dataset.popChapter));
+          togglePopover(false);
+        });
+      });
+    }
+
+    function togglePopover(force) {
+      popState.open = typeof force === 'boolean' ? force : !popState.open;
+      bookPopover.hidden = !popState.open;
+      btnBookSelector.setAttribute('aria-expanded', popState.open ? 'true' : 'false');
+      const chevron = document.getElementById('book-selector-chevron');
+      if (chevron) chevron.classList.toggle('rotate-180', popState.open);
+      if (popState.open) renderPopover();
+    }
+
+    btnBookSelector.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (displayMenuOpen) toggleDisplayMenu(false);
+      togglePopover();
+    });
+
+    document.querySelectorAll('.pop-testament-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        popState.testament = btn.dataset.popTestament;
+        popState.bookId = QUICK_BOOKS_CATALOG[popState.testament][0].id;
+        document.querySelectorAll('.pop-testament-btn').forEach(b => {
+          const active = b === btn;
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+          b.className = active
+            ? 'pop-testament-btn px-gutter-sm py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs font-label text-label-sm'
+            : 'pop-testament-btn px-gutter-sm py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm';
+        });
+        renderPopover();
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (popState.open && !bookPopover.contains(e.target) && !btnBookSelector.contains(e.target)) {
+        togglePopover(false);
+      }
+      if (displayMenuOpen && !displayMenuPopover.contains(e.target) && !btnDisplayMenu.contains(e.target)) {
+        toggleDisplayMenu(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (popState.open) togglePopover(false);
+        if (displayMenuOpen) toggleDisplayMenu(false);
+      }
+    });
+
+    // Initial render + dynamic folder loading
+    renderVerses();
+    renderContextLinks();
+    (async () => {
+      await BibleFolderLoader.loadManifest();
+      const loaded = await BibleFolderLoader.loadPassage(popState.activeBookId, popState.chapter);
+      if (loaded) renderVerses();
+    })();
+  </script>
+
+
+</body></html>

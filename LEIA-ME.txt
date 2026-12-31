@@ -1,0 +1,28 @@
+LEITOR BÍBLICO
+
+Para usar: descompacte o zip e dê dois cliques em ABRIR.html.
+(O visual e as fontes vêm da internet, então fique conectado.)
+
+VERSÕES
+  NAA  Bíblia completa            github.com/damarals/biblias   (c) SBB, uso pessoal
+  JPS  Antigo Testamento, inglês  seu arquivo JPS.json (1917, domínio público)
+  WLC  hebraico                   github.com/openscriptures/morphhb
+       Westminster Leningrad Codex (domínio público);
+       Open Scriptures Hebrew Bible, CC BY 4.0.
+
+PASTAS
+  ABRIR.html             o leitor (seu index mais recente, adaptado para abrir
+                         sem servidor)
+  dados/                 textos usados pelo ABRIR.html
+  data/bibles/           os mesmos textos em JSON, na estrutura do Stitch
+  app/leitor/index.html  seu index mais recente, intacto (não abre os textos
+                         com dois cliques).
+
+OBSERVAÇÕES
+  - O menu lista 16 livros e a grade de capítulos vai até 30 (depois use as setas).
+  - Alguns versículos foram reorganizados para as versões baterem:
+    hebraico e JPS seguem a numeração das Bíblias em português.
+  - Hebraico: onde há ketiv/qere, foi usado o qere.
+  - NAA: 9 versículos que estavam no capítulo seguinte voltaram ao lugar;
+    Ap 12:18 foi unido ao 12:17.
+  - No seu JPS.json faltam Ml 4:1-6 e um trecho de 1Rs 22:43.
