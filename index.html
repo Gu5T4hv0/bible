@@ -449,7 +449,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Verses Container (Rendered dynamically from BIBLE_VERSIONS_REGISTRY) -->
-        <div id="verses-container" class="w-full md:w-3/4 md:mx-auto lg:w-1/2 px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-24 lg:pb-gutter-lg flex flex-col gap-gutter-md">
+        <div id="verses-container" class="w-full md:w-11/12 md:mx-auto lg:w-1/2 px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-24 lg:pb-gutter-lg flex flex-col gap-gutter-md">
           <!-- Populated by inline script -->
         </div>
 
@@ -1194,14 +1194,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         contextPanel.hidden = true;
         readerSection.classList.add('md:col-span-12');
         readerSection.classList.remove('md:col-span-6');
-        versesContainer.classList.add('md:w-3/4', 'md:mx-auto', 'lg:w-1/2');
+        versesContainer.classList.add('md:w-11/12', 'md:mx-auto', 'lg:w-1/2');
         return;
       }
 
       contextPanel.hidden = false;
       readerSection.classList.remove('md:col-span-12');
       readerSection.classList.add('md:col-span-6');
-      versesContainer.classList.remove('md:w-3/4', 'md:mx-auto', 'lg:w-1/2');
+      versesContainer.classList.remove('md:w-11/12', 'md:mx-auto', 'lg:w-1/2');
 
       const links = HISTORICAL_CONTEXT_LINKS.filter(item => {
         const matchesVerse = item.verses.includes(state.selectedVerse);
