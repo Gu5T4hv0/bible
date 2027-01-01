@@ -198,7 +198,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .animate-panel-in {
       animation: sheetSlideUp 220ms cubic-bezier(0.2, 0, 0, 1) both;
     }
-    @media (min-width: 1024px) {
+    @media (min-width: 768px) {
       .animate-panel-in {
         animation: panelSlideLeft 220ms cubic-bezier(0.2, 0, 0, 1) both;
       }
@@ -424,10 +424,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </header>
 
     <!-- Main Split-Pane Workspace -->
-    <main class="flex-1 w-full grid grid-cols-1 lg:grid-cols-12">
+    <main class="flex-1 w-full grid grid-cols-1 md:grid-cols-12">
 
       <!-- Left/Center Column: Biblical Text Reader -->
-      <section id="reader-section" aria-label="Leitor bíblico" class="lg:col-span-12 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col">
+      <section id="reader-section" aria-label="Leitor bíblico" class="md:col-span-12 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col">
 
         <!-- Reader Chapter Heading -->
         <div class="px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-gutter-sm flex flex-col items-center">
@@ -449,7 +449,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Verses Container (Rendered dynamically from BIBLE_VERSIONS_REGISTRY) -->
-        <div id="verses-container" class="w-full lg:w-1/2 lg:mx-auto px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-24 lg:pb-gutter-lg flex flex-col gap-gutter-md">
+        <div id="verses-container" class="w-full md:w-3/4 md:mx-auto lg:w-1/2 px-gutter-md lg:px-gutter-xl pt-gutter-lg pb-24 lg:pb-gutter-lg flex flex-col gap-gutter-md">
           <!-- Populated by inline script -->
         </div>
 
@@ -471,7 +471,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Right Column / Responsive Sheet: Historical & Cultural Context Web Links (Shown only when a verse is clicked) -->
-      <aside id="context-panel" hidden aria-label="Contexto histórico e cultural" class="animate-panel-in fixed inset-x-0 bottom-0 z-40 max-h-[768px] overflow-y-auto rounded-t-lg lg:rounded-none lg:static lg:max-h-none lg:overflow-visible lg:col-span-6 bg-light-surface-container-low dark:bg-dark-surface-container-low shadow-neu-flat dark:shadow-dark-neu-flat flex flex-col" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <aside id="context-panel" hidden aria-label="Contexto histórico e cultural" class="animate-panel-in fixed inset-x-0 bottom-0 z-40 max-h-[768px] overflow-y-auto pb-24 md:pb-0 rounded-t-lg md:rounded-none md:static md:max-h-none md:overflow-visible md:col-span-6 bg-light-surface-container-low dark:bg-dark-surface-container-low shadow-neu-flat dark:shadow-dark-neu-flat flex flex-col" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
 
         <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
           <div class="flex items-start justify-between gap-gutter-sm">
@@ -1192,16 +1192,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     function renderContextLinks() {
       if (state.selectedVerse === null) {
         contextPanel.hidden = true;
-        readerSection.classList.add('lg:col-span-12');
-        readerSection.classList.remove('lg:col-span-6');
-        versesContainer.classList.add('lg:w-1/2', 'lg:mx-auto');
+        readerSection.classList.add('md:col-span-12');
+        readerSection.classList.remove('md:col-span-6');
+        versesContainer.classList.add('md:w-3/4', 'md:mx-auto', 'lg:w-1/2');
         return;
       }
 
       contextPanel.hidden = false;
-      readerSection.classList.remove('lg:col-span-12');
-      readerSection.classList.add('lg:col-span-6');
-      versesContainer.classList.remove('lg:w-1/2', 'lg:mx-auto');
+      readerSection.classList.remove('md:col-span-12');
+      readerSection.classList.add('md:col-span-6');
+      versesContainer.classList.remove('md:w-3/4', 'md:mx-auto', 'lg:w-1/2');
 
       const links = HISTORICAL_CONTEXT_LINKS.filter(item => {
         const matchesVerse = item.verses.includes(state.selectedVerse);
