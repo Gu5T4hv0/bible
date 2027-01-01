@@ -235,16 +235,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Top Navigation Bar (Sefaria-inspired) -->
     <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-sm dark:shadow-dark-neu-sm">
-      <div class="w-full px-gutter-md lg:px-gutter-xl min-h-[3.5rem] py-1.5 lg:py-0 flex flex-wrap items-center justify-between gap-x-gutter-md gap-y-1.5">
+      <div class="w-full px-gutter-md lg:px-gutter-xl min-h-[3.5rem] py-1.5 md:py-0 flex flex-wrap items-center justify-between gap-x-gutter-sm lg:gap-x-gutter-md gap-y-1.5">
 
         <!-- Brand & Passage Breadcrumb -->
-        <div class="flex items-center gap-gutter-md min-w-0">
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md min-w-0">
           <div class="flex items-center gap-gutter-sm shrink-0">
             <span class="w-8 h-8 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-neu-xs dark:shadow-dark-neu-xs flex items-center justify-center font-headline text-title-md">א</span>
-            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface hidden sm:inline">Mikraot</span>
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface hidden lg:inline">Mikraot</span>
           </div>
 
-          <span class="text-light-outline-variant dark:text-dark-outline-variant hidden sm:inline" aria-hidden="true">/</span>
+          <span class="text-light-outline-variant dark:text-dark-outline-variant hidden lg:inline" aria-hidden="true">/</span>
 
           <nav aria-label="Navegação de livro e capítulo" class="relative flex items-center gap-gutter-xs">
             <button type="button" id="btn-book-selector" aria-expanded="false" aria-controls="book-chapter-popover" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
@@ -279,24 +279,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </nav>
         </div>
 
-        <!-- Reading Mode Tabs + Version A/B Selectors (Top Bar) -->
-        <div class="order-3 lg:order-2 w-full lg:w-auto flex flex-wrap items-center justify-between lg:justify-start gap-gutter-md pt-1.5 lg:pt-0">
-          <!-- COMPONENT: tabs-horizontal -->
-          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
-            <div role="tablist" aria-label="Modo de visualização do texto" class="flex items-center gap-1 p-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm">
-              <button role="tab" id="tab-interlinear" aria-selected="true" tabindex="0" data-view-mode="interlinear" class="view-tab px-gutter-md py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary font-label text-label-lg transition-all duration-state-change ease-state-change">
-                <span data-design-text-token="label-lg">Leitura</span>
-              </button>
-              <button role="tab" id="tab-compare" aria-selected="false" tabindex="-1" data-view-mode="compare" class="view-tab px-gutter-md py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change">
-                <span data-design-text-token="label-lg">Comparar versões</span>
-              </button>
-            </div>
-          </div>
+        <!-- Compare Versions Button + Version A/B Selectors (Top Bar) -->
+        <div class="order-3 md:order-2 w-full md:w-auto flex flex-wrap items-center justify-between md:justify-start gap-gutter-sm lg:gap-gutter-md pt-1.5 md:pt-0">
+          <button type="button" id="btn-toggle-compare" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-sm lg:px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">compare_arrows</span>
+            <span data-design-text-token="label-lg">Comparar versões</span>
+          </button>
 
           <!-- Version Selector (Modular slot for future Bible version files) -->
           <div class="flex items-center gap-gutter-sm">
             <div class="flex items-center gap-gutter-xs">
-              <label for="select-version-primary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden sm:inline">Versão </span>A:</label>
+              <label for="select-version-primary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden lg:inline">Versão </span>A:</label>
               <select id="select-version-primary" class="rounded-md border-0 bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface font-body text-body-sm py-1.5 pl-2.5 pr-7 focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary">
                 <option value="naa" selected>NAA</option>
                 <option value="jps">JPS</option>
@@ -304,7 +297,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div id="compare-version-wrapper" class="hidden flex items-center gap-gutter-xs">
-              <label for="select-version-secondary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden sm:inline">Versão </span>B:</label>
+              <label for="select-version-secondary" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span class="hidden lg:inline">Versão </span>B:</label>
               <select id="select-version-secondary" class="rounded-md border-0 bg-light-surface-container dark:bg-dark-surface-container shadow-neu-inset-sm dark:shadow-dark-neu-inset-sm text-light-on-surface dark:text-dark-on-surface font-body text-body-sm py-1.5 pl-2.5 pr-7 focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary">
                 <option value="jps" selected>JPS</option>
                 <option value="naa">NAA</option>
@@ -314,9 +307,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Right Group: Search + Display Controls -->
-        <div class="order-2 lg:order-3 relative flex items-center gap-gutter-sm shrink-0">
+        <div class="order-2 md:order-3 relative flex items-center gap-gutter-sm shrink-0">
           <!-- Search Input -->
-          <div class="w-40 hidden md:block">
+          <div class="w-28 lg:w-40 hidden md:block">
             <label for="search-passage" class="sr-only">Buscar</label>
             <div class="relative flex items-center">
               <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-2.5 pointer-events-none" aria-hidden="true">search</span>
@@ -1260,21 +1253,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       `).join('');
     }
 
-    // Event listeners: View Mode Tabs
-    document.querySelectorAll('.view-tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        state.viewMode = tab.dataset.viewMode;
-        document.querySelectorAll('.view-tab').forEach(t => {
-          const active = t === tab;
-          t.setAttribute('aria-selected', active ? 'true' : 'false');
-          t.setAttribute('tabindex', active ? '0' : '-1');
-          t.className = active
-            ? 'view-tab px-gutter-md py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-primary dark:text-dark-primary font-label text-label-lg transition-all duration-state-change ease-state-change'
-            : 'view-tab px-gutter-md py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change';
-        });
-        compareWrapper.classList.toggle('hidden', state.viewMode !== 'compare');
-        renderVerses();
-      });
+    // Event listener: Compare Versions Toggle Button
+    const btnToggleCompare = document.getElementById('btn-toggle-compare');
+    btnToggleCompare.addEventListener('click', () => {
+      const isCompare = state.viewMode !== 'compare';
+      state.viewMode = isCompare ? 'compare' : 'interlinear';
+      btnToggleCompare.setAttribute('aria-pressed', isCompare ? 'true' : 'false');
+      btnToggleCompare.className = isCompare
+        ? 'inline-flex items-center gap-gutter-xs px-gutter-sm lg:px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm font-label text-label-lg transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'inline-flex items-center gap-gutter-xs px-gutter-sm lg:px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs hover:shadow-neu-sm dark:hover:shadow-dark-neu-sm active:shadow-neu-inset-sm dark:active:shadow-dark-neu-inset-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+      compareWrapper.classList.toggle('hidden', !isCompare);
+      renderVerses();
     });
 
     // Event listeners: Theme filter chips
