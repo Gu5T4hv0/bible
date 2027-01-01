@@ -447,7 +447,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Mobile Bottom Segmented Chapter Bar -->
-        <div class="lg:hidden fixed bottom-4 inset-x-4 z-30 pointer-events-none flex items-center justify-center">
+        <div id="mobile-bottom-nav" class="lg:hidden fixed bottom-4 left-4 right-4 z-30 pointer-events-none flex items-center justify-center transition-all duration-state-change">
           <div class="pointer-events-auto w-full max-w-sm flex items-center gap-1 p-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-flat dark:shadow-dark-neu-flat" role="group" aria-label="Navegação de capítulo">
             <button type="button" id="mobile-prev-chapter" disabled aria-label="Capítulo anterior" class="inline-flex items-center justify-center w-11 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-neu-xs dark:shadow-dark-neu-xs text-light-on-surface-variant dark:text-dark-on-surface-variant opacity-40 cursor-not-allowed transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
               <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
@@ -1183,11 +1183,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
 
     function renderContextLinks() {
+      const mobileBottomNav = document.getElementById('mobile-bottom-nav');
       if (state.selectedVerse === null) {
         contextPanel.hidden = true;
         readerSection.classList.add('md:col-span-12');
         readerSection.classList.remove('md:col-span-6');
         versesContainer.classList.add('md:w-11/12', 'md:mx-auto', 'lg:w-1/2');
+        if (mobileBottomNav) mobileBottomNav.classList.remove('md:right-[calc(50%+1rem)]');
         return;
       }
 
@@ -1195,6 +1197,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       readerSection.classList.remove('md:col-span-12');
       readerSection.classList.add('md:col-span-6');
       versesContainer.classList.remove('md:w-11/12', 'md:mx-auto', 'lg:w-1/2');
+      if (mobileBottomNav) mobileBottomNav.classList.add('md:right-[calc(50%+1rem)]');
 
       const links = HISTORICAL_CONTEXT_LINKS.filter(item => {
         const matchesVerse = item.verses.includes(state.selectedVerse);
